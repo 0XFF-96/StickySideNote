@@ -166,3 +166,7 @@ Things deliberately left out of this first version:
 1. Turn off "Launch at login" in the menu bar menu, then choose "Quit".
 2. Delete `/Applications/StickySideNote.app`, or run `brew uninstall --cask stickysidenote`.
 3. Delete `~/Library/Application Support/StickySideNote/` to remove your notes.
+
+## Licence
+
+[MIT](LICENSE). The bundled DM Sans font is licensed under the SIL Open Font License.
